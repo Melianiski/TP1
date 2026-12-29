@@ -41,13 +41,13 @@ const jugadores = [
         dados: 140,
         preguntas: 85
     },
-     {
+    {
         nombre: "gUMER",
         cartas: 50,
         dados: 20,
         preguntas: 680
     },
-     {
+    {
         nombre: "zakk",
         cartas: 25,
         dados: 11,
@@ -71,6 +71,13 @@ const jugadores = [
         dados: 7,
         preguntas: 7
     }
+
+     {
+        nombre: "Melichi",
+        cartas: 96,
+        dados: 6,
+        preguntas: 28
+    }
 ];
 
 for (let i = 0; i < jugadores.length; i++) {
@@ -80,7 +87,7 @@ for (let i = 0; i < jugadores.length; i++) {
         jugadores[i].preguntas;
 }
 
-jugadores.sort(function(a, b) { // ordena el array segun el total
+jugadores.sort(function (a, b) { // ordena el array segun el total
     return b.total - a.total;
 });
 
