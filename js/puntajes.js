@@ -70,14 +70,14 @@ const jugadores = [
         cartas: 7,
         dados: 7,
         preguntas: 7
-    }
+    },
 
-     {
+    {
         nombre: "Melichi",
         cartas: 96,
         dados: 6,
         preguntas: 28
-    }
+    },
 ];
 
 for (let i = 0; i < jugadores.length; i++) {
